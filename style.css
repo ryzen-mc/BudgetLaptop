@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(135, 0, 0);
+}
+
+h1 {
+    text-align: center;
+    color: aliceblue;
+    font-weight: bolder;
+    font-family: consolas;
+}
+
+h2 {
+color: cornsilk;
+}
+
+button {
+    background-color: violet;
+    font-size: 18px;
+}
+a {
+    color: lawngreen;
+    font-weight: 900;
+}
+a:hover{
+    color: dodgerblue;
+    transition: 0.5;
+}
